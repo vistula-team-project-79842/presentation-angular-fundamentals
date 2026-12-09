@@ -7,6 +7,8 @@ Technical presentation for **Team Project – IT** (Vistula University), topic *
 | Student ID | Name | GitHub | Contribution |
 |---|---|---|---|
 | 79842 | Mehmet Can Arıtürk | [vistula-team-project-79842](https://github.com/vistula-team-project-79842) | Part 1 (slides 1–14): introduction, SPA, Angular CLI and project structure, architecture, components and life cycle, data binding, control flow, pipes, inputs/outputs and signals, services, dependency injection. Repository setup and README. |
+| 79791 | Furkan Çokpınar | [vistula-team-project-79791](https://github.com/vistula-team-project-79791) | Part 2 (slides 15–28): routing, route parameters, guards and lazy loading, template-driven and reactive forms, HttpClient and CRUD service, loading and error states, end-to-end request flow, testing and tooling, Angular vs React vs Vue, common mistakes, summary and references. |
+
 
 ## Links
 
@@ -43,6 +45,24 @@ All examples use one simple domain: a task manager (list, detail, create, comple
 - 17:33 Inputs, outputs and signals
 - 19:06 Services
 - 20:40 Dependency injection
+
+- **Part 2 – Furkan Çokpınar (79791)**
+
+- 22:23 Routing
+- 23:48 Route parameters, guards and lazy loading
+- 25:21 Forms: template-driven vs reactive
+- 26:49 Template-driven task form
+- 28:16 Reactive task form with validation
+- 29:47 HttpClient
+- 31:28 CRUD service with RxJS
+- 33:02 Loading, empty and error states
+- 34:33 End-to-end: adding a task
+- 36:07 Testing and tooling
+- 37:42 Angular vs React vs Vue
+- 39:21 Common mistakes
+- 40:59 Summary and best practices
+- 42:37 References and thank you
+
 
 Total length: 43:30. The recording uses AI narration that reads the speaker notes of the slides (one English voice for each part).
 
